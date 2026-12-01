@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T06:45:06.537712+00:00",
+ "aggiornato": "2026-12-01T07:44:28.044904+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 102,
+  "offerte_valide": 87,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -111,32 +111,6 @@
     "valida_fino": "2026-12-31"
    },
    {
-    "fornitore": "Ccrenergia",
-    "piva": "02803430780",
-    "offerta": "Offerta CCR Energia “Luce RELAX Fix24 Mono”",
-    "codice": "002367ESFFL01XXLRELAXFISSO24MONO",
-    "prezzo": 0.159,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 573.3,
-    "url": "https://www.ccrenergia.it/",
-    "valida_fino": "2026-11-30"
-   },
-   {
-    "fornitore": "Polisenergia",
-    "piva": "05050950657",
-    "offerta": "PRIMA DOMESTICO PREZZO FISSO 24 MESI",
-    "codice": "017247ESFML36XX02611013FAFIXX265",
-    "prezzo": 0.16379,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 586.23,
-    "url": "https://www.polisenergia.it/cte-offerte",
-    "valida_fino": "2026-11-30"
-   },
-   {
     "fornitore": "Ovenergy",
     "piva": "12952081003",
     "offerta": "Fix OV Domestici",
@@ -217,15 +191,15 @@
    {
     "fornitore": "Egogreen",
     "piva": "11484710964",
-    "offerta": "Ego Casa Sicura Autunno",
-    "codice": "036064ESFML02XX000000000ECSA1026",
+    "offerta": "Ego Casa Sicura Autunno Lazio",
+    "codice": "036064ESFML02XX00000000ECSAL1026",
     "prezzo": 0.168,
     "fisso_anno": 178.8,
     "una_tantum": 0.0,
     "durata_mesi": 12,
     "spesa_fornitore": 632.4,
     "url": "www.egogreen.it/offerta/luce-e-gas-casa/",
-    "valida_fino": "2026-11-30"
+    "valida_fino": "2027-02-28"
    },
    {
     "fornitore": "Alphastar",
@@ -254,19 +228,6 @@
     "valida_fino": "2026-12-02"
    },
    {
-    "fornitore": "Agespenergia",
-    "piva": "02727450120",
-    "offerta": "Mia Fissa 36 Agesp",
-    "codice": "000446ESFML03XXXXXEEMIAFISSA36AG",
-    "prezzo": 0.179,
-    "fisso_anno": 152.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 36,
-    "spesa_fornitore": 635.3,
-    "url": "https://agespenergia.it/offerte-energia-elettrica/mia-fissa-luce/",
-    "valida_fino": "2026-11-30"
-   },
-   {
     "fornitore": "Unionenergia",
     "piva": "02195350687",
     "offerta": "FIXSML1LCMT0127A",
@@ -278,19 +239,6 @@
     "spesa_fornitore": 639.33,
     "url": "https://download.unionenergia.it/cte/FIXSML1LCMT0127A",
     "valida_fino": "2026-12-07"
-   },
-   {
-    "fornitore": "Enel",
-    "piva": "06655971007",
-    "offerta": "Enel Flash Luce",
-    "codice": "000142ESFML01XXResECAn0000120930",
-    "prezzo": 0.17949,
-    "fisso_anno": 156.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 640.62,
-    "url": "https://www.enel.it/it-it/offerte-luce-gas/tutte-offerte",
-    "valida_fino": "2026-11-30"
    },
    {
     "fornitore": "Ajoenergia",
@@ -371,19 +319,6 @@
     "valida_fino": "2026-12-31"
    },
    {
-    "fornitore": "Sinergylucegas",
-    "piva": "03589630239",
-    "offerta": "FAMILY LUCE FIX ED S11",
-    "codice": "025867ESFFL01XX000001126S11FIXED",
-    "prezzo": 0.1958,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 672.66,
-    "url": "https://sinergylucegas.com/offerta-family-luce-fix-ed-s11/",
-    "valida_fino": "2026-11-30"
-   },
-   {
     "fornitore": "Illumia",
     "piva": "02356770988",
     "offerta": "Prezzo Garantito Luce 36",
@@ -408,19 +343,6 @@
     "spesa_fornitore": 677.99,
     "url": "https://www.gelsia.it/GelsiaCasaLuceFix24Mono13.12",
     "valida_fino": "2026-12-13"
-   },
-   {
-    "fornitore": "Freenergy",
-    "piva": "02922520735",
-    "offerta": "018587ESFFL01XXFREEFIXHOME112026",
-    "codice": "018587ESFFL01XXFREEFIXHOME112026",
-    "prezzo": 0.2255,
-    "fisso_anno": 72.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 680.85,
-    "url": "https://freenergy.it/luce-prezzo-fisso/",
-    "valida_fino": "2026-11-30"
    },
    {
     "fornitore": "Bartonenergy",
@@ -473,19 +395,6 @@
     "spesa_fornitore": 744.0,
     "url": "https://enepulita-webcli.serviceict.it/PortaleClienti/Landing/ListaListiniPubblici",
     "valida_fino": "2026-12-09"
-   },
-   {
-    "fornitore": "Energicalucegas",
-    "piva": "02189860063",
-    "offerta": "Energica Km0",
-    "codice": "000552ESFML01XXM26ENERGICAKM0DOM",
-    "prezzo": 0.2365,
-    "fisso_anno": 120.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 758.55,
-    "url": "https://www.energicalucegas.it/it/luce/offerte_mercato_libero/energica-km0/",
-    "valida_fino": "2026-11-30"
    },
    {
     "fornitore": "Enegan",
@@ -545,21 +454,8 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 59,
+  "offerte_valide": 52,
   "top": [
-   {
-    "fornitore": "Vuscom",
-    "piva": "02635680545",
-    "offerta": "GAS BLOCCA IL PREZZO 36 MESI",
-    "codice": "001233GSFML01XXDOMGASBLOCCAPRE36",
-    "prezzo": 0.59,
-    "fisso_anno": 120.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 36,
-    "spesa_fornitore": 946.0,
-    "url": "https://www.vuscom.it/offerta/gas-prezzo-sicuro-36-mesi-casa-gas/",
-    "valida_fino": "2026-11-30"
-   },
    {
     "fornitore": "Wow360",
     "piva": "02090620689",
@@ -585,22 +481,22 @@
     "spesa_fornitore": 1096.0,
     "url": "https://www.ovenergy.it/",
     "valida_fino": "2026-12-31"
+   },
+   {
+    "fornitore": "Alphastar",
+    "piva": "02575910415",
+    "offerta": "GAS_Fisso_No_Stress_Family_DO",
+    "codice": "025280GSFML02XXXXX26XNSFAMILYXDO",
+    "prezzo": 0.6186,
+    "fisso_anno": 263.88,
+    "una_tantum": 0.0,
+    "durata_mesi": null,
+    "spesa_fornitore": 1129.92,
+    "url": "https://www.alphastar.it/it/offerte-attive",
+    "valida_fino": "2026-12-31"
    }
   ],
   "candidati": [
-   {
-    "fornitore": "Vuscom",
-    "piva": "02635680545",
-    "offerta": "GAS BLOCCA IL PREZZO 36 MESI",
-    "codice": "001233GSFML01XXDOMGASBLOCCAPRE36",
-    "prezzo": 0.59,
-    "fisso_anno": 120.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 36,
-    "spesa_fornitore": 946.0,
-    "url": "https://www.vuscom.it/offerta/gas-prezzo-sicuro-36-mesi-casa-gas/",
-    "valida_fino": "2026-11-30"
-   },
    {
     "fornitore": "Wow360",
     "piva": "02090620689",
@@ -719,19 +615,6 @@
     "valida_fino": "2026-12-02"
    },
    {
-    "fornitore": "Enel",
-    "piva": "06655971007",
-    "offerta": "Enel  Flash Gas",
-    "codice": "000142GSFML01XXResECAn0000120941",
-    "prezzo": 0.84,
-    "fisso_anno": 156.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 1332.0,
-    "url": "https://www.enel.it/it-it/offerte-luce-gas/tutte-offerte",
-    "valida_fino": "2026-11-30"
-   },
-   {
     "fornitore": "Segnoverde",
     "piva": "01884540467",
     "offerta": "CHIARISSIMA FIX PERTE",
@@ -795,19 +678,6 @@
     "spesa_fornitore": 1416.8,
     "url": "www.bartonenergy.it/offerte-gas-casa-b-flat-home",
     "valida_fino": "2026-12-19"
-   },
-   {
-    "fornitore": "Sinergylucegas",
-    "piva": "03589630239",
-    "offerta": "FAMILY GAS FIX GD SP10 AR",
-    "codice": "025867GSFML01XX001026SP10FIXGDAR",
-    "prezzo": 0.88,
-    "fisso_anno": 279.6,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 1511.6,
-    "url": "https://sinergylucegas.com/offerta-family-gas-fix-gd-sp10-ar/",
-    "valida_fino": "2026-11-30"
    },
    {
     "fornitore": "Centralenergy",
