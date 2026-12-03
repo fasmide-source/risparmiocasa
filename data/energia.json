@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T07:42:57.280623+00:00",
+ "aggiornato": "2026-12-03T07:47:11.077288+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 87,
+  "offerte_valide": 84,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -213,19 +213,6 @@
     "spesa_fornitore": 632.43,
     "url": "https://www.alphastar.it/it/offerte-attive",
     "valida_fino": "2027-01-31"
-   },
-   {
-    "fornitore": "Egreenitalia",
-    "piva": "09892970964",
-    "offerta": "EF149.0_13.0_0120_2Y",
-    "codice": "026691ESFFL02XXGRE149Q13S12XPR2Y",
-    "prezzo": 0.1771,
-    "fisso_anno": 156.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 634.17,
-    "url": "https://www.egreenitalia.it/mercato-libero-test/tramite-agenzia/",
-    "valida_fino": "2026-12-02"
    },
    {
     "fornitore": "Unionenergia",
@@ -454,7 +441,7 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 52,
+  "offerte_valide": 50,
   "top": [
    {
     "fornitore": "Wow360",
@@ -600,19 +587,6 @@
     "spesa_fornitore": 1250.0,
     "url": "https://www.abacoenergia.it",
     "valida_fino": "2026-12-17"
-   },
-   {
-    "fornitore": "Egreenitalia",
-    "piva": "09892970964",
-    "offerta": "GF74.00_12.0_0090_2Y",
-    "codice": "026691GSFML02XXGREX74Q12C09XPR2Y",
-    "prezzo": 0.83,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 1306.0,
-    "url": "https://www.egreenitalia.it/mercato-libero-test/canale-diretto/",
-    "valida_fino": "2026-12-02"
    },
    {
     "fornitore": "Segnoverde",
