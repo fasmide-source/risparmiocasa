@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T06:21:08.973930+00:00",
+ "aggiornato": "2026-12-06T06:20:55.184377+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 84,
+  "offerte_valide": 66,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -163,19 +163,6 @@
     "valida_fino": "2026-12-10"
    },
    {
-    "fornitore": "Tirreniaenergia",
-    "piva": "06029650659",
-    "offerta": "ENERGIA FISSO DOM  Q12 24M",
-    "codice": "037080ESFFL11XXXXEEXXFIX12DOMX26",
-    "prezzo": 0.176,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 619.2,
-    "url": "www.tirreniaenergia.it",
-    "valida_fino": "2026-12-05"
-   },
-   {
     "fornitore": "Enerviva",
     "piva": "03318060542",
     "offerta": "Enerviva SenzaPensieri Luce fino al 31.12.2028",
@@ -252,32 +239,6 @@
     "spesa_fornitore": 644.4,
     "url": "https://www.sunrisesrl.it/offerte-luce/",
     "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Gasway",
-    "piva": "07941160967",
-    "offerta": "LUCE SEMPLICE FIX 3Y",
-    "codice": "014629ESFML01XXGSMPUDFIX26113YEE",
-    "prezzo": 0.19726,
-    "fisso_anno": 120.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 652.61,
-    "url": "https://www.gasway.it/offerte-tariffe-luce-gas-casa/",
-    "valida_fino": "2026-12-05"
-   },
-   {
-    "fornitore": "Vestinagaseluce",
-    "piva": "01671550687",
-    "offerta": "LUCE SEMPLICE FIX 3Y",
-    "codice": "001435ESFML01XXVSMPUDFIX26113YEE",
-    "prezzo": 0.19726,
-    "fisso_anno": 120.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 652.61,
-    "url": "https://www.vestinagaseluce.it/offerte-per-la-tua-casa/",
-    "valida_fino": "2026-12-05"
    },
    {
     "fornitore": "Ermespower",
@@ -441,7 +402,7 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 50,
+  "offerte_valide": 49,
   "top": [
    {
     "fornitore": "Wow360",
@@ -561,19 +522,6 @@
     "spesa_fornitore": 1217.8,
     "url": "https://asmenergia.com/offerte-casa/#gas-casa",
     "valida_fino": "2026-12-10"
-   },
-   {
-    "fornitore": "Tirreniaenergia",
-    "piva": "06029650659",
-    "offerta": "GAS FISSO DOM Q12 12M",
-    "codice": "037080GSFML11XXXGASXXFIX12DOMX26",
-    "prezzo": 0.77,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 1222.0,
-    "url": "www.tirreniaenergia.it",
-    "valida_fino": "2026-12-05"
    },
    {
     "fornitore": "Abacoenergia",
