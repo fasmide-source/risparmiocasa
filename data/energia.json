@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T06:20:55.184377+00:00",
+ "aggiornato": "2026-12-07T06:46:12.965181+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 66,
+  "offerte_valide": 65,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -213,19 +213,6 @@
     "spesa_fornitore": 639.33,
     "url": "https://download.unionenergia.it/cte/FIXSML1LCMT0127A",
     "valida_fino": "2026-12-07"
-   },
-   {
-    "fornitore": "Ajoenergia",
-    "piva": "03839870924",
-    "offerta": "AJO FISSO 36",
-    "codice": "030205ESVFL11XX000AJOFIXX36X1126",
-    "prezzo": 0.185,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 643.5,
-    "url": "https://ajoenergia.it/offerta-casa/ajo-fisso-36/",
-    "valida_fino": "2026-12-06"
    },
    {
     "fornitore": "Sunriseenergia",
