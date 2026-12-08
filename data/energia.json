@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T06:46:12.965181+00:00",
+ "aggiornato": "2026-12-08T06:24:57.812911+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 65,
+  "offerte_valide": 57,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -202,19 +202,6 @@
     "valida_fino": "2027-01-31"
    },
    {
-    "fornitore": "Unionenergia",
-    "piva": "02195350687",
-    "offerta": "FIXSML1LCMT0127A",
-    "codice": "027208ESFML01XX00000000000034756",
-    "prezzo": 0.2079,
-    "fisso_anno": 78.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 639.33,
-    "url": "https://download.unionenergia.it/cte/FIXSML1LCMT0127A",
-    "valida_fino": "2026-12-07"
-   },
-   {
     "fornitore": "Sunriseenergia",
     "piva": "02073990976",
     "offerta": "CasaFixCap2603med",
@@ -389,7 +376,7 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 49,
+  "offerte_valide": 41,
   "top": [
    {
     "fornitore": "Wow360",
@@ -561,19 +548,6 @@
     "spesa_fornitore": 1385.6,
     "url": "https://www.gelsia.it/GelsiaCasaGasFix24_13.12",
     "valida_fino": "2026-12-13"
-   },
-   {
-    "fornitore": "Unionenergia",
-    "piva": "02195350687",
-    "offerta": "FIXSML1GCMT0127A",
-    "codice": "027208GSFML01XX00000000000034755",
-    "prezzo": 0.94,
-    "fisso_anno": 72.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 1388.0,
-    "url": "https://download.unionenergia.it/cte/FIXSML1GCMT0127A",
-    "valida_fino": "2026-12-07"
    },
    {
     "fornitore": "Bartonenergy",
