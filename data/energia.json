@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T07:07:17.093539+00:00",
+ "aggiornato": "2026-12-10T07:12:28.023876+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 57,
+  "offerte_valide": 38,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -280,19 +280,6 @@
     "valida_fino": "2026-12-19"
    },
    {
-    "fornitore": "Segnoverde",
-    "piva": "01884540467",
-    "offerta": "CHIARISSIMA FIX PERTE",
-    "codice": "000453ESFML01XX51360CHIARISSITEC",
-    "prezzo": 0.20889,
-    "fisso_anno": 160.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 724.0,
-    "url": "https://segnoverde-webcli.serviceict.it/PortaleClienti/Landing/ListaListiniPubblici",
-    "valida_fino": "2026-12-09"
-   },
-   {
     "fornitore": "Optimaitalia",
     "piva": "07469040633",
     "offerta": "Super Casa Smart",
@@ -304,19 +291,6 @@
     "spesa_fornitore": 742.59,
     "url": "https://www.optimaitalia.com/tutte-offerte.html",
     "valida_fino": "2026-12-13"
-   },
-   {
-    "fornitore": "Energiapulita",
-    "piva": "10802400969",
-    "offerta": "CASA SICURA",
-    "codice": "029456ESFML01XX50843CASAXSICUEPN",
-    "prezzo": 0.20889,
-    "fisso_anno": 180.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 744.0,
-    "url": "https://enepulita-webcli.serviceict.it/PortaleClienti/Landing/ListaListiniPubblici",
-    "valida_fino": "2026-12-09"
    },
    {
     "fornitore": "Enegan",
@@ -376,7 +350,7 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 41,
+  "offerte_valide": 21,
   "top": [
    {
     "fornitore": "Wow360",
@@ -509,32 +483,6 @@
     "spesa_fornitore": 1250.0,
     "url": "https://www.abacoenergia.it",
     "valida_fino": "2026-12-17"
-   },
-   {
-    "fornitore": "Segnoverde",
-    "piva": "01884540467",
-    "offerta": "CHIARISSIMA FIX PERTE",
-    "codice": "000453GSFML01XX51369CHIARISSITEC",
-    "prezzo": 0.849,
-    "fisso_anno": 160.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 1348.6,
-    "url": "https://segnoverde-webcli.serviceict.it/PortaleClienti/Landing/ListaListiniPubblici",
-    "valida_fino": "2026-12-09"
-   },
-   {
-    "fornitore": "Energiapulita",
-    "piva": "10802400969",
-    "offerta": "CASA SICURA",
-    "codice": "029456GSFML01XX50853CASAXSICUEPN",
-    "prezzo": 0.849,
-    "fisso_anno": 180.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 1368.6,
-    "url": "https://enepulita-webcli.serviceict.it/PortaleClienti/Landing/ListaListiniPubblici",
-    "valida_fino": "2026-12-09"
    },
    {
     "fornitore": "Gelsia",
