@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T07:12:28.023876+00:00",
+ "aggiornato": "2026-12-11T07:05:40.657525+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 38,
+  "offerte_valide": 36,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -148,19 +148,6 @@
     "spesa_fornitore": 598.5,
     "url": "https://enermed.it/offerta",
     "valida_fino": "2027-06-30"
-   },
-   {
-    "fornitore": "Asmenergia",
-    "piva": "01985180189",
-    "offerta": "FIX24 LUCE CASA",
-    "codice": "000606ESFFL01XXEFIX24LUCEC002611",
-    "prezzo": 0.183,
-    "fisso_anno": 118.8,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 612.9,
-    "url": "https://asmenergia.com/offerte-casa/#luce-casa",
-    "valida_fino": "2026-12-10"
    },
    {
     "fornitore": "Enerviva",
@@ -330,19 +317,6 @@
     "spesa_fornitore": 823.85,
     "url": "https://www.pefpower.it/it/home",
     "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Ape Energia",
-    "piva": "03288990710",
-    "offerta": "Bee Flat",
-    "codice": "000432ESFML01XXAPEBEEFLAT2026V05",
-    "prezzo": 0.2612,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 26,
-    "spesa_fornitore": 849.24,
-    "url": "https://www.ape-energia.it/offerte-luce/",
-    "valida_fino": "2026-12-10"
    }
   ],
   "errore": null
@@ -350,7 +324,7 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 21,
+  "offerte_valide": 20,
   "top": [
    {
     "fornitore": "Wow360",
@@ -457,19 +431,6 @@
     "spesa_fornitore": 1202.0,
     "url": "https://www.illumia.it/casa/gas/energia-lunga-gas/",
     "valida_fino": "2026-12-11"
-   },
-   {
-    "fornitore": "Asmenergia",
-    "piva": "01985180189",
-    "offerta": "FIX24 GAS CASA",
-    "codice": "000606GSFML01XXGFIX24GASC0002610",
-    "prezzo": 0.785,
-    "fisso_anno": 118.8,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 1217.8,
-    "url": "https://asmenergia.com/offerte-casa/#gas-casa",
-    "valida_fino": "2026-12-10"
    },
    {
     "fornitore": "Abacoenergia",
