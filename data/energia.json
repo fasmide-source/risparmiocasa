@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T07:05:40.657525+00:00",
+ "aggiornato": "2026-12-12T06:50:52.155594+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 36,
+  "offerte_valide": 34,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -228,19 +228,6 @@
     "valida_fino": "2026-12-31"
    },
    {
-    "fornitore": "Illumia",
-    "piva": "02356770988",
-    "offerta": "Prezzo Garantito Luce 36",
-    "codice": "000155ESFML08XXZZ05056Z261111E01",
-    "prezzo": 0.205,
-    "fisso_anno": 120.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 36,
-    "spesa_fornitore": 673.49,
-    "url": "https://www.illumia.it/casa/luce/offerte-illumia-generalizzate/?p=null",
-    "valida_fino": "2026-12-11"
-   },
-   {
     "fornitore": "Gelsia",
     "piva": "05970420963",
     "offerta": "GELSIA CASA LUCE FIX24",
@@ -324,7 +311,7 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 20,
+  "offerte_valide": 10,
   "top": [
    {
     "fornitore": "Wow360",
@@ -418,19 +405,6 @@
     "spesa_fornitore": 1129.92,
     "url": "https://www.ermespower.it/offerte/",
     "valida_fino": "2027-01-31"
-   },
-   {
-    "fornitore": "Illumia",
-    "piva": "02356770988",
-    "offerta": "Energia Lunga Gas",
-    "codice": "000155GSFML10XXZZZZ03847Z261111G",
-    "prezzo": 0.79,
-    "fisso_anno": 96.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 36,
-    "spesa_fornitore": 1202.0,
-    "url": "https://www.illumia.it/casa/gas/energia-lunga-gas/",
-    "valida_fino": "2026-12-11"
    },
    {
     "fornitore": "Abacoenergia",
