@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T10:56:41.505425+00:00",
+ "aggiornato": "2026-12-20T11:00:22.760339+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 27,
+  "offerte_valide": 26,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -215,19 +215,6 @@
     "valida_fino": "2026-12-31"
    },
    {
-    "fornitore": "Bartonenergy",
-    "piva": "03555090541",
-    "offerta": "B-FLAT LUCE HOME: (0,1790)",
-    "codice": "026650ESFML01XX00ONCFISAFLH21026",
-    "prezzo": 0.1969,
-    "fisso_anno": 178.8,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 710.43,
-    "url": "www.bartonenergy.it/offerte-luce-casa-b-flat-home",
-    "valida_fino": "2026-12-19"
-   },
-   {
     "fornitore": "Enegan",
     "piva": "06017420487",
     "offerta": "Famiglia_Spensierata_+",
@@ -272,7 +259,7 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 8,
+  "offerte_valide": 7,
   "top": [
    {
     "fornitore": "Wow360",
@@ -366,19 +353,6 @@
     "spesa_fornitore": 1129.92,
     "url": "https://www.ermespower.it/offerte/",
     "valida_fino": "2027-01-31"
-   },
-   {
-    "fornitore": "Bartonenergy",
-    "piva": "03555090541",
-    "offerta": "B-FLAT HOME GAS: (0,91)",
-    "codice": "026650GSFML01XX00ONCFIXAFLH21026",
-    "prezzo": 0.91,
-    "fisso_anno": 142.8,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 1416.8,
-    "url": "www.bartonenergy.it/offerte-gas-casa-b-flat-home",
-    "valida_fino": "2026-12-19"
    },
    {
     "fornitore": "Centralenergy",
