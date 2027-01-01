@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T13:22:05.981708+00:00",
+ "aggiornato": "2027-01-01T13:52:23.031314+00:00",
  "profilo": {
   "E": {
    "consumo": 2700,
@@ -15,7 +15,7 @@
  "luce": {
   "fonte": "caricamento manuale: PO_Offerte_E_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 26,
+  "offerte_valide": 14,
   "top": [
    {
     "fornitore": "Italygreenpower",
@@ -44,17 +44,17 @@
     "valida_fino": "2027-12-31"
    },
    {
-    "fornitore": "Wow360",
-    "piva": "02090620689",
-    "offerta": "FIX CASA",
-    "codice": "026852ESFFL02XX00000000FIXCASA26",
+    "fornitore": "Enermed",
+    "piva": "03111940924",
+    "offerta": "EE IDEA CASA SWITCH FIX",
+    "codice": "020536ESVFL01XX0EEDOSWITCFIX0926",
     "prezzo": 0.155,
-    "fisso_anno": 108.0,
+    "fisso_anno": 180.0,
     "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 526.5,
-    "url": "https://www.wow360.it/",
-    "valida_fino": "2026-12-31"
+    "durata_mesi": 12,
+    "spesa_fornitore": 598.5,
+    "url": "https://enermed.it/offerta",
+    "valida_fino": "2027-06-30"
    }
   ],
   "candidati": [
@@ -85,45 +85,6 @@
     "valida_fino": "2027-12-31"
    },
    {
-    "fornitore": "Wow360",
-    "piva": "02090620689",
-    "offerta": "FIX CASA",
-    "codice": "026852ESFFL02XX00000000FIXCASA26",
-    "prezzo": 0.155,
-    "fisso_anno": 108.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 526.5,
-    "url": "https://www.wow360.it/",
-    "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Asectrade",
-    "piva": "03973800877",
-    "offerta": "SICURA LUCE - MONORARIO DOMESTICO D2 RESIDENTE FINO 3 KW",
-    "codice": "000328ESFFL01XX00000000000OP2060",
-    "prezzo": 0.1495,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 547.65,
-    "url": "https://asectrade.it/offerte/",
-    "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Ovenergy",
-    "piva": "12952081003",
-    "offerta": "Fix OV Domestici",
-    "codice": "021889ESFML07XXYYYFIXOVF0LCA2026",
-    "prezzo": 0.168,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 597.6,
-    "url": "https://www.ovenergy.it/",
-    "valida_fino": "2026-12-31"
-   },
-   {
     "fornitore": "Enermed",
     "piva": "03111940924",
     "offerta": "EE IDEA CASA SWITCH FIX",
@@ -135,19 +96,6 @@
     "spesa_fornitore": 598.5,
     "url": "https://enermed.it/offerta",
     "valida_fino": "2027-06-30"
-   },
-   {
-    "fornitore": "Enerviva",
-    "piva": "03318060542",
-    "offerta": "Enerviva SenzaPensieri Luce fino al 31.12.2028",
-    "codice": "017257ESFML01XX000000ENCFNCC2609",
-    "prezzo": 0.17996,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 24,
-    "spesa_fornitore": 629.89,
-    "url": "www.enerviva.it",
-    "valida_fino": "2026-12-31"
    },
    {
     "fornitore": "Egogreen",
@@ -176,19 +124,6 @@
     "valida_fino": "2027-01-31"
    },
    {
-    "fornitore": "Sunriseenergia",
-    "piva": "02073990976",
-    "offerta": "CasaFixCap2603med",
-    "codice": "039679ESFFL00XXCasaFixCAP2603med",
-    "prezzo": 0.172,
-    "fisso_anno": 180.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 36,
-    "spesa_fornitore": 644.4,
-    "url": "https://www.sunrisesrl.it/offerte-luce/",
-    "valida_fino": "2026-12-31"
-   },
-   {
     "fornitore": "Ermespower",
     "piva": "06469960485",
     "offerta": "Fisso_EEL_Fisso 2.0_DO",
@@ -200,32 +135,6 @@
     "spesa_fornitore": 654.0,
     "url": "https://www.ermespower.it/offerte/",
     "valida_fino": "2027-01-31"
-   },
-   {
-    "fornitore": "Martelius",
-    "piva": "01806250625",
-    "offerta": "GALATTICA 2.0.",
-    "codice": "038693ESFML01XX00000000000034737",
-    "prezzo": 0.1199,
-    "fisso_anno": 336.0,
-    "una_tantum": 0.0,
-    "durata_mesi": 12,
-    "spesa_fornitore": 659.73,
-    "url": "https://martelius.it/",
-    "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Enegan",
-    "piva": "06017420487",
-    "offerta": "Famiglia_Spensierata_+",
-    "codice": "002521ESFML03XX000000000000EPSDO",
-    "prezzo": 0.1899,
-    "fisso_anno": 262.8,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 775.53,
-    "url": "https://www.enegan.it/offerte-consumer-enegan",
-    "valida_fino": "2026-12-31"
    },
    {
     "fornitore": "Eviso",
@@ -241,17 +150,17 @@
     "valida_fino": "2027-02-01"
    },
    {
-    "fornitore": "Pefpower",
-    "piva": "02306970514",
-    "offerta": "Fisso_Rata_Costante_Luce_Home_EE_DO",
-    "codice": "028280ESFML01XXXXXXXEDL26BXDOXRF",
-    "prezzo": 0.21737,
-    "fisso_anno": 236.95,
+    "fornitore": "Sunriseenergia",
+    "piva": "02073990976",
+    "offerta": "BasePF2024",
+    "codice": "039679ESFML00XXBasePF20240000000",
+    "prezzo": 0.25,
+    "fisso_anno": 180.0,
     "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 823.85,
-    "url": "https://www.pefpower.it/it/home",
-    "valida_fino": "2026-12-31"
+    "durata_mesi": 36,
+    "spesa_fornitore": 855.0,
+    "url": "https://www.sunrisesrl.it/offerte-luce/",
+    "valida_fino": "2099-12-31"
    }
   ],
   "errore": null
@@ -259,88 +168,8 @@
  "gas": {
   "fonte": "caricamento manuale: PO_Offerte_G_MLIBERO_20261113.xml",
   "data_file": "2026-11-13",
-  "offerte_valide": 7,
+  "offerte_valide": 3,
   "top": [
-   {
-    "fornitore": "Wow360",
-    "piva": "02090620689",
-    "offerta": "FIX CASA",
-    "codice": "026852GSVML02XX00000000FIXCASA26",
-    "prezzo": 0.64,
-    "fisso_anno": 96.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 992.0,
-    "url": "https://www.wow360.it/",
-    "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Ovenergy",
-    "piva": "12952081003",
-    "offerta": "Fix OV domestici gas",
-    "codice": "021889GSFML07XXYYFIXGASOVCAS2026",
-    "prezzo": 0.68,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 1096.0,
-    "url": "https://www.ovenergy.it/",
-    "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Alphastar",
-    "piva": "02575910415",
-    "offerta": "GAS_Fisso_No_Stress_Family_DO",
-    "codice": "025280GSFML02XXXXX26XNSFAMILYXDO",
-    "prezzo": 0.6186,
-    "fisso_anno": 263.88,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 1129.92,
-    "url": "https://www.alphastar.it/it/offerte-attive",
-    "valida_fino": "2026-12-31"
-   }
-  ],
-  "candidati": [
-   {
-    "fornitore": "Wow360",
-    "piva": "02090620689",
-    "offerta": "FIX CASA",
-    "codice": "026852GSVML02XX00000000FIXCASA26",
-    "prezzo": 0.64,
-    "fisso_anno": 96.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 992.0,
-    "url": "https://www.wow360.it/",
-    "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Ovenergy",
-    "piva": "12952081003",
-    "offerta": "Fix OV domestici gas",
-    "codice": "021889GSFML07XXYYFIXGASOVCAS2026",
-    "prezzo": 0.68,
-    "fisso_anno": 144.0,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 1096.0,
-    "url": "https://www.ovenergy.it/",
-    "valida_fino": "2026-12-31"
-   },
-   {
-    "fornitore": "Alphastar",
-    "piva": "02575910415",
-    "offerta": "GAS_Fisso_No_Stress_Family_DO",
-    "codice": "025280GSFML02XXXXX26XNSFAMILYXDO",
-    "prezzo": 0.6186,
-    "fisso_anno": 263.88,
-    "una_tantum": 0.0,
-    "durata_mesi": null,
-    "spesa_fornitore": 1129.92,
-    "url": "https://www.alphastar.it/it/offerte-attive",
-    "valida_fino": "2026-12-31"
-   },
    {
     "fornitore": "Ermespower",
     "piva": "06469960485",
@@ -355,17 +184,45 @@
     "valida_fino": "2027-01-31"
    },
    {
-    "fornitore": "Centralenergy",
-    "piva": "06909290485",
-    "offerta": "G_CONSUMER_FIXA_NO DEP_Q426",
-    "codice": "029332GSFML02XXGCONSUMFIXANDQ426",
-    "prezzo": 1.34,
-    "fisso_anno": 168.0,
+    "fornitore": "Alphastar",
+    "piva": "02575910415",
+    "offerta": "GAS_No_Stress_Family_DO_Lumen",
+    "codice": "025280GSFML02XXXXXXXXXXELS26AXDO",
+    "prezzo": 0.6186,
+    "fisso_anno": 275.88,
     "una_tantum": 0.0,
     "durata_mesi": null,
-    "spesa_fornitore": 2044.0,
-    "url": "https://drive.google.com/file/d/1XXMhDCMNcnQci2yUr01oJnDy-z4ibTx1/view?usp=drive_link",
-    "valida_fino": "2026-12-31"
+    "spesa_fornitore": 1141.92,
+    "url": "https://www.alphastar.it/it/offerte-attive",
+    "valida_fino": "2027-01-31"
+   }
+  ],
+  "candidati": [
+   {
+    "fornitore": "Ermespower",
+    "piva": "06469960485",
+    "offerta": "Fisso_GAS_Fisso Home_DO",
+    "codice": "022112GSFML01XXXXXXXXXXEHF26AXDO",
+    "prezzo": 0.6186,
+    "fisso_anno": 263.88,
+    "una_tantum": 0.0,
+    "durata_mesi": null,
+    "spesa_fornitore": 1129.92,
+    "url": "https://www.ermespower.it/offerte/",
+    "valida_fino": "2027-01-31"
+   },
+   {
+    "fornitore": "Alphastar",
+    "piva": "02575910415",
+    "offerta": "GAS_No_Stress_Family_DO_Lumen",
+    "codice": "025280GSFML02XXXXXXXXXXELS26AXDO",
+    "prezzo": 0.6186,
+    "fisso_anno": 275.88,
+    "una_tantum": 0.0,
+    "durata_mesi": null,
+    "spesa_fornitore": 1141.92,
+    "url": "https://www.alphastar.it/it/offerte-attive",
+    "valida_fino": "2027-01-31"
    }
   ],
   "errore": null
